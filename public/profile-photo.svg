@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Placeholder for actual photo -->
+  <defs>
+    <style>
+      .photo-frame { fill: none; stroke: #f76b1c; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect class="photo-frame" x="10" y="10" width="180" height="180" rx="90" />
+</svg>
